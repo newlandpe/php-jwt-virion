@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace ChernegaSergiy\PhpJwtVirion;
+namespace Newlandpe\PhpJwtVirion;
 
-use ChernegaSergiy\PhpJwtVirion\Exception\JwtException;
+use Newlandpe\PhpJwtVirion\Exception\JwtException;
 use Firebase\JWT\JWT;
 use Firebase\JWT\Key;
 use Throwable;

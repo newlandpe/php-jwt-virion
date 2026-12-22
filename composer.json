@@ -1,5 +1,5 @@
 {
-    "name": "chernegasergiy/php-jwt-virion",
+    "name": "newlandpe/php-jwt-virion",
     "description": "Virion wrapping firebase/php-jwt for use in PocketMine-MP plugins.",
     "type": "library",
     "license": "LicenseRef-CSSM-Unlimited-2.0",
@@ -16,13 +16,13 @@
     },
     "autoload": {
         "psr-4": {
-            "ChernegaSergiy\\PhpJwtVirion\\": "src/ChernegaSergiy/PhpJwtVirion/"
+            "Newlandpe\\PhpJwtVirion\\": "src/Newlandpe/PhpJwtVirion/"
         }
     },
     "extra": {
         "virion": {
             "spec": "3.1",
-            "namespace-root": "ChernegaSergiy\\PhpJwtVirion"
+            "namespace-root": "Newlandpe\\PhpJwtVirion"
         }
     }
 }

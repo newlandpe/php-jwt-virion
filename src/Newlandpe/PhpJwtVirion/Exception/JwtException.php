@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace ChernegaSergiy\PhpJwtVirion\Exception;
+namespace Newlandpe\PhpJwtVirion\Exception;
 
 use RuntimeException;
 
