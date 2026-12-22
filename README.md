@@ -1,6 +1,6 @@
 # php-jwt-virion
 
-[![Poggit CI](https://poggit.pmmp.io/ci.shield/xauth-ecosystem/php-jwt-virion/php-jwt-virion)](https://poggit.pmmp.io/ci/xauth-ecosystem/php-jwt-virion/php-jwt-virion)
+[![Poggit CI](https://poggit.pmmp.io/ci.shield/newlandpe/php-jwt-virion/php-jwt-virion)](https://poggit.pmmp.io/ci/newlandpe/php-jwt-virion/php-jwt-virion)
 
 PocketMine-MP Virion (v3.1) wrapper for the `firebase/php-jwt` library. 
 It uses Composer natively to pull the library during the Poggit-CI build process, meaning security updates to the underlying library are not frozen.
@@ -14,7 +14,7 @@ projects:
   YourPluginName:
     path: ""
     libs:
-      - src: xauth-ecosystem/php-jwt-virion/php-jwt-virion
+      - src: newlandpe/php-jwt-virion/php-jwt-virion
         version: ^0.1
 ```
 
@@ -25,8 +25,8 @@ And in your `composer.json`, you do **not** need to require `firebase/php-jwt` d
 You can use the provided `JwtHelper` class to encode and decode tokens easily within your plugin:
 
 ```php
-use ChernegaSergiy\PhpJwtVirion\JwtHelper;
-use ChernegaSergiy\PhpJwtVirion\Exception\JwtException;
+use Newlandpe\PhpJwtVirion\JwtHelper;
+use Newlandpe\PhpJwtVirion\Exception\JwtException;
 
 $secretKey = "your-256-bit-secret";
 $helper = new JwtHelper($secretKey);
