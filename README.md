@@ -1,6 +1,4 @@
-# <img src=".github/logo.png" align="right" width="128" alt="php-jwt-virion logo">php-jwt-virion
-
-[![Poggit CI](https://poggit.pmmp.io/ci.shield/newlandpe/php-jwt-virion/php-jwt-virion)](https://poggit.pmmp.io/ci/newlandpe/php-jwt-virion/php-jwt-virion)
+# <img src=".github/logo.png" align="right" width="128" alt="php-jwt-virion logo">php-jwt-virion [![Build](https://github.com/newlandpe/php-jwt-virion/actions/workflows/build.yml/badge.svg)](https://github.com/newlandpe/php-jwt-virion/actions/workflows/build.yml)
 
 PocketMine-MP Virion (v3.1) wrapper for the `firebase/php-jwt` library. 
 It uses Composer natively to pull the library during the Poggit-CI build process, meaning security updates to the underlying library are not frozen.
