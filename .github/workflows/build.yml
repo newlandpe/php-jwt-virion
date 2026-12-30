@@ -19,8 +19,18 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v7
 
+      - name: Fetch firebase/php-jwt for PHPStan
+        uses: actions/checkout@v7
+        with:
+          repository: firebase/php-jwt
+          ref: v7.3.1
+          path: .phpstan/php-jwt
+
       - name: Build php-jwt-virion.phar
-        uses: newlandpe/pmmp-phar-action@2e416a12c35c21cf28f2d018adcae33babd9bf87
+        uses: newlandpe/pmmp-phar-action@69ae9203b9d101d014e25d5d594235bdb171ebdb
+        with:
+          phpstan-deps: |
+            .phpstan/php-jwt
 
       - name: Upload PHAR artifact
         uses: actions/upload-artifact@v7
