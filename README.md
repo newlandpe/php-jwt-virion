@@ -1,4 +1,4 @@
-# php-jwt-virion
+# <img src=".github/logo.png" align="right" width="128" alt="php-jwt-virion logo">php-jwt-virion
 
 [![Poggit CI](https://poggit.pmmp.io/ci.shield/newlandpe/php-jwt-virion/php-jwt-virion)](https://poggit.pmmp.io/ci/newlandpe/php-jwt-virion/php-jwt-virion)
 
