@@ -5,3 +5,4 @@ projects:
   php-jwt-virion:
     path: ""
     type: library
+...
